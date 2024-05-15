@@ -9,8 +9,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "yarn vite build && sed -i'' -e 's/const CACHE = new lruCache\\.LRUCache({ max: 1e3 });/const CACHE = new lruCache({ max: 1e3 });/g' ./dist/index.cjs",
-    "build:watch": "yarn vite build --watch"
+    "build": "node init && yarn vite build && sed -i'' -e 's/const CACHE = new lruCache\\.LRUCache({ max: 1e3 });/const CACHE = new lruCache({ max: 1e3 });/g' ./dist/index.cjs",
+    "build:watch": "node init && yarn vite build --watch"
   },
   "dependencies": {
     "@calcom/core": "*",
